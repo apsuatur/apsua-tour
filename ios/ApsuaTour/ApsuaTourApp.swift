@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 import WebKit
 
 @main
@@ -34,7 +35,7 @@ private final class BrowserPage: UIViewController, WKNavigationDelegate, WKUIDel
         browser.allowsBackForwardNavigationGestures = true
     }
 
-    required init?(coder: NSCoder) { nil }
+    required init?(coder: NSCoder) { return nil }
 
     override func loadView() {
         view = browser
